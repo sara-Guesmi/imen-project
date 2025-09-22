@@ -16,13 +16,11 @@ import {
   useTheme,
   useMediaQuery,
   Fade,
-  Zoom,
 } from "@mui/material";
 import {
   Close as CloseIcon,
   KeyboardArrowDown,
   People,
-  ArrowForward,
   Smartphone,
   Security,
   Favorite,
@@ -31,7 +29,6 @@ import {
   Laptop,
   Headphones,
   Calculate,
-  Star,
 } from "@mui/icons-material";
 import { createTheme, ThemeProvider } from "@mui/material/styles";
 
@@ -230,55 +227,6 @@ export default function StudentExchangeLanding() {
               </Typography>
             </Fade>
 
-            <Zoom in timeout={2000}>
-              <Box
-                sx={{
-                  display: "flex",
-                  gap: 2,
-                  justifyContent: "center",
-                  flexWrap: "wrap",
-                  mb: 8,
-                }}
-              >
-                <Button
-                  variant="contained"
-                  size="large"
-                  endIcon={<ArrowForward />}
-                  sx={{
-                    background: "linear-gradient(45deg, #3b82f6, #8b5cf6)",
-                    borderRadius: 25,
-                    px: 4,
-                    py: 1.5,
-                    fontSize: "1.1rem",
-                    "&:hover": {
-                      transform: "scale(1.05)",
-                      boxShadow: "0 10px 30px rgba(59, 130, 246, 0.3)",
-                    },
-                    transition: "all 0.3s ease",
-                  }}
-                >
-                  Start Trading Now
-                </Button>
-                <Button
-                  variant="outlined"
-                  size="large"
-                  sx={{
-                    borderRadius: 25,
-                    px: 4,
-                    py: 1.5,
-                    fontSize: "1.1rem",
-                    borderWidth: 2,
-                    "&:hover": {
-                      borderWidth: 2,
-                      backgroundColor: "rgba(59, 130, 246, 0.1)",
-                    },
-                  }}
-                >
-                  Watch Demo
-                </Button>
-              </Box>
-            </Zoom>
-
             {/* Scroll Indicator */}
             <Box
               sx={{
@@ -362,8 +310,8 @@ export default function StudentExchangeLanding() {
           </Grid>
         </Container>
 
-        {/* Features Section */}
-        <Box sx={{ bgcolor: "rgba(30, 41, 59, 0.3)", py: 10 }}>
+        {/* Features Section - Added ID here */}
+        <Box id="features" sx={{ bgcolor: "rgba(30, 41, 59, 0.3)", py: 10 }}>
           <Container maxWidth="lg">
             <Typography
               variant="h2"
@@ -421,8 +369,8 @@ export default function StudentExchangeLanding() {
           </Container>
         </Box>
 
-        {/* How It Works Section */}
-        <Container maxWidth="lg" sx={{ py: 10 }}>
+        {/* How It Works Section - Added ID here */}
+        <Container id="how-it-works" maxWidth="lg" sx={{ py: 10 }}>
           <Typography
             variant="h2"
             sx={{
